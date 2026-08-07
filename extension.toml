@@ -1,0 +1,8 @@
+id = "ember-glade-theme"
+name = "Ember Glade Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "A ember glade theme for Zed."
+repository = "https://github.com/example/ember-glade-theme"
+themes = ["./themes/ember-glade.json"]
